@@ -42,6 +42,11 @@ button,[role="button"]{min-height:44px;cursor:pointer}
 .pill{display:inline-flex;align-items:center;gap:7px;background:rgba(11,11,13,.66);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px);border-radius:999px;padding:8px 14px;font-size:.82rem;font-weight:700;text-decoration:none}
 .pill .stars{color:var(--gold);letter-spacing:.12em}
 .pill.red{background:var(--red);border-color:var(--red)}
+a.pill{cursor:pointer;transition:background .15s ease,border-color .15s ease,transform .15s ease}
+a.pill:hover{background:rgba(217,164,65,.22);border-color:var(--gold)}
+a.pill:active{transform:scale(.98)}
+a.pill:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.pill .ext{color:var(--gold);font-weight:800}
 .hero h1{font-size:clamp(2.9rem,12vw,7rem);font-weight:700}
 .hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--ink)}
 .hero p.lead{max-width:34rem;font-size:1.08rem;color:#ece9e2;margin:16px 0 26px}
@@ -144,7 +149,7 @@ footer a{color:#f0a6c8;font-weight:700;text-decoration:none}
   </div>
   <div class="wrap hero-body">
     <div class="pills">
-      <span class="pill"><span class="stars">★★★★★</span> 5,0 no Google · 8 avaliações</span>
+      <a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=Est%C3%A9tica+automotiva+Kareca%2C+R.+Cat%C3%A3o+Coelho%2C+8%2C+Morada+Ga%C3%BAcha%2C+Gravata%C3%AD+-+RS" target="_blank" rel="noopener" aria-label="Ver as avaliações da Kareca Chapeação e Pintura no Google"><span class="stars">★★★★★</span> 5,0 no Google · 8 avaliações <span class="ext" aria-hidden="true">↗</span></a>
       <span class="pill red">Até 12x no cartão</span>
       <a class="pill" href="https://www.instagram.com/kareca_chapeacao" target="_blank" rel="noopener">@kareca_chapeacao</a>
       <a class="pill" href="https://www.tiktok.com/@karecachapeacaoepintura" target="_blank" rel="noopener">TikTok @karecachapeacaoepintura</a>
